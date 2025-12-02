@@ -1,0 +1,81 @@
+Sistem Konsultasi Penyakit Mata Berbasis NLP dengan Reasoning dan Semantic Scoring
+
+1. Permasalahan
+Permasalahan utama yang dihadapi dalam proyek ini adalah:
+
+Ketidaksesuaian jenis dataset yang umum tersedia
+Dataset penyakit mata yang banyak beredar di internet umumnya berupa gambar (fundus, OCT, foto slit-lamp) untuk keperluan analisis citra dan deep learning. Jenis data ini tidak selaras dengan tujuan tugas, yaitu konsultasi berbasis teks keluhan pasien.
+
+Keterbatasan dataset penyakit-gejala dengan bobot
+Meskipun ada dataset yang memetakan penyakit ke daftar gejala, sebagian besar tidak menyertakan bobot, derajat kepentingan, atau parameter yang diperlukan untuk pendekatan supervised seperti probabilistic reasoning atau certainty factor. Hal ini mempersulit proses normalisasi dan training model berbasis angka.
+
+Variasi bahasa alami dalam keluhan pasien
+Pengguna dapat menggunakan istilah yang berbeda untuk keluhan yang sama (misalnya "buram", "samar", "ngeblur" untuk blurred vision). Sistem harus mampu mengakomodasi sinonim dan variasi frasa ini agar tidak bergantung pada kecocokan kata literal.
+
+2. Tujuan
+
+Merancang dan mengimplementasikan sistem konsultasi penyakit mata berbasis teks yang dapat menerima input keluhan pasien dalam Bahasa Indonesia dan menghasilkan daftar penyakit yang mungkin beserta skor kedekatan.
+
+Mengimplementasikan mekanisme reasoning dengan ketidakpastian (uncertainty) melalui kombinasi skor semantik (cosine similarity) dan skor lexical-IDF.
+
+Menyediakan penjelasan (reasoning) yang transparan kepada user dalam bentuk kata-kata kunci yang mendukung diagnosis sistem.
+
+3. Landasan Teori
+
+3.1. Knowledge-Based System dan Expert System
+Dalam proyek ini:
+Basis pengetahuan direpresentasikan dalam file dataset_nlp.json, yang berisi definisi struktur data untuk setiap penyakit: ID, nama, alias, deskripsi, dan gejala.
+Inference engine diimplementasikan di modul engine.py yang melakukan perhitungan kemiripan antara keluhan pengguna dengan profil penyakit.
+
+3.2. Knowledge Acquisition (KA)
+Pada proyek ini, pengetahuan diperoleh melalui analisis dokumen teks (document-based KA):
+sumber: Wikipedia, EyeWiki, dan artikel kesehatan (Halodoc, Alodokter, dsb.),
+jenis pengetahuan: deskripsi penyakit, daftar gejala, alias penyakit, dan kalimat keluhan yang umum.
+
+3.3. Knowledge Representation (KR)
+3.3.1. Representasi struktural (simbolik)
+Setiap penyakit dimodelkan sebagai “entitas” dengan atribut:
+id : kode penyakit (misal D01, D02),
+name : nama penyakit (misal konjungtivitis),
+aliases : daftar nama lain,
+description : deskripsi naratif penyakit,
+symptoms : deskripsi naratif gejala.
+Selain itu, terdapat kamus:
+PHRASE_NORMALIZATION_RULES untuk normalisasi frasa multi-kata,
+WORD_SYNONYM_MAP untuk normalisasi kata dan sinonim,
+STOPWORDS untuk menghapus kata-kata umum.
+Struktur ini dapat dipandang sebagai bentuk frame sederhana untuk setiap penyakit.
+3.3.2. Representasi vektor (sub-simbolik)
+Seluruh teks profil penyakit digabung menjadi satu dokumen dan dipetakan ke dalam vektor embedding menggunakan SentenceTransformer.
+Representasi vektor ini memungkinkan sistem untuk menangkap kedekatan makna antara keluhan dan deskripsi penyakit, tidak hanya kecocokan kata literal.
+Kombinasi antara struktur simbolik dan embedding vektor ini menjadikan sistem sebagai contoh hybrid knowledge representation: neuro-symbolic.
+
+3.4. Natural Language Processing (NLP)
+NLP digunakan untuk:
+memproses kalimat keluhan pengguna,
+memproses deskripsi penyakit di basis pengetahuan,
+menormalisasi sinonim dan frasa,
+serta membangun embedding kalimat.
+Tahapan umum NLP dalam proyek ini:
+Lowercasing teks,
+Normalisasi frasa (misalnya “seperti ada yang menghalangi” → “penglihatan tertutup tirai”),
+Pembersihan karakter non-alfanumerik,
+Tokenisasi berbasis spasi,
+Pemetaan sinonim kata (misalnya “buram”, “samar”, “berkabut” → “kabur”),
+Penghapusan stopword,
+Representasi sebagai teks normalisasi (untuk lexical reasoning) dan vektor embedding (untuk semantic reasoning).
+
+3.5. Reasoning dan Ketidakpastian
+Ketidakpastian dalam sistem ini ditangani melalui:
+Similarity-based reasoning: menghitung kedekatan antara keluhan dan profil penyakit dalam ruang vektor,
+Scoring: menggabungkan skor semantik (cosine similarity) dan skor lexical-IDF menjadi satu nilai derajat dukungan antara 0–1.
+
+Pengembangan Selanjutnya
+
+Pada versi sekarang, sistem bekerja dalam skema satu arah : pengguna memasukkan keluhan dalam bentuk teks → modul NLP melakukan pemetaan keluhan → skor kemiripan → perankingan penyakit → sistem langsung mengembalikan hasil dalam satu langkah.
+
+Alur ini sudah cukup untuk uji konsep, tetapi masih terasa kaku dan kurang mencerminkan proses konsultasi yang terjadi di dunia nyata, di mana dokter dan pasien saling bertanya jawab secara bertahap untuk mengerucutkan kemungkinan diagnosis.
+
+Pada pengembangan berikutnya, sistem akan dikembangkan menjadi chatbot konsultasi interaktif. Skemanya sebagai berikut: ketika pengguna menulis keluhan awal, misalnya "mata saya buram", engine tidak hanya langsung mengembalikan daftar penyakit terurut, tetapi terlebih dahulu menghimpun himpunan kandidat penyakit yang memiliki gejala terkait (misalnya semua penyakit yang mengandung konsep "penglihatan kabur/buram") menggunakan pipeline yang sudah ada (sentence embedding + lexical-IDF scoring). Dari daftar kandidat tersebut, sistem kemudian menganalisis gejala pembeda yang paling informatif di antara penyakit-penyakit teratas, lalu merespon balik dalam bentuk pertanyaan klarifikasi.
+
+Secara konseptual, pengembangan ini tetap mempertahankan logic dasar yang sudah ada (hybrid semantic–lexical scoring dengan SentenceTransformer dan kamus sinonim), namun menambahkan lapisan strategi pemilihan pertanyaan berbasis gejala pembeda di atasnya. Di tahap lanjutan, mekanisme pemilihan pertanyaan ini dapat dimodelkan sebagai modul reasoning tambahan (misalnya mirip decision tree dinamis di atas ruang gejala), sehingga sistem tidak hanya melakukan reasoning untuk "memilih penyakit mana yang paling mirip", tetapi juga untuk "pertanyaan apa yang paling efektif diajukan pada langkah berikutnya" dalam proses konsultasi.

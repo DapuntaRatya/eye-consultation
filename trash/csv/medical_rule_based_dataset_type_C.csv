@@ -1,0 +1,21 @@
+Rule_ID,Gejala,Penyakit,Sumber
+R01,eye_redness;eyelid_swelling;eyelid_crusting,Blepharitis,AAO
+R02,painful_lid_lump;eyelid_swelling,Hordeolum,AAO
+R03,painless_lid_lump;chronic,Chalazion,AAO
+R04,eye_redness;thick_discharge;itching,Conjunctivitis,NEI
+R05,pain;photophobia;corneal_opacity,Keratitis,AAO
+R06,eye_redness;pain;photophobia;blurred_vision,Uveitis,MayoClinic
+R07,dryness;burning_sensation;watery_eyes,Dry_Eye_Disease,AAO
+R08,eyelash_loss;foreign_body_sensation,Trichiasis,ICD-10 H02
+R09,pain;blister_rash;vision_loss,Herpes_Zoster_Ophthalmicus,AAO
+R10,eye_pressure;vision_loss;color_fading,Glaucoma,NEI
+R11,blurred_vision;double_vision;color_fading,Cataract,NEI
+R12,floaters;vision_loss,Diabetic_Retinopathy,NEI
+R13,flashes_of_light;floaters;vision_loss,Retinal_Detachment,AAO
+R14,blurred_vision;central_vision_loss,Macular_Degeneration,NEI
+R15,eye_redness;foreign_body_sensation,Pterygium,AAO
+R16,pain;foreign_body_sensation;corneal_opacity,Corneal_Abrasion,MayoClinic
+R17,itching;eye_redness;watery_eyes,Allergic_Conjunctivitis,AAO
+R18,pain;photophobia;corneal_opacity;tearing,Bacterial_Keratitis,AAO
+R19,watery_eyes;itching;viral_exposure,Viral_Conjunctivitis,NEI
+R20,itching;eyelid_swelling;skin_flaking,Eyelid_Dermatitis,AAO

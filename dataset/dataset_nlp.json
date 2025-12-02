@@ -1,0 +1,107 @@
+[
+    {
+        "id": "D01",
+        "name": "konjungtivitis",
+        "aliases": ["conjunctivitis", "radang selaput mata", "pinkeye", "pink eye", "madras eye", "conjunctivaitis", "conjunctiva inflammation"],
+        "description": "peradangan selaput mata. peradangan pada lapisan terluar mata dan permukaan bagian dalam kelopak mata. peradangan atau infeksi pada konjungtiva, infeksi virus. infeksi bakteri. reaksi alergi, misalnya akibat debu atau tungau.",
+        "symptoms": "mata merah, berair, terasa panas, dan belekan, tetapi penderita tidak akan mengalami gangguan penglihatan. kulit di sekitar mata tampak kering, bengkak, bentol, dan kusam. mata merah di satu atau kedua mata. mata juga sering terasa gatal dan seperti ada pasir. mata dapat mengeluarkan cairan kental yang membentuk kerak pada malam hari, sehingga menyulitkan membuka mata di pagi hari. pembesaran kelenjar getah bening. mata terasa terbakar atau sakit. kelopak mata bengkak. penglihatan kabur. mata sensitif terhadap cahaya. keluar cairan berwarna hijau atau putih dari mata. mata memerah. mata gatal. pembengkakan mata. mata kering dan berair. iritasi mata. mata terasa sakit dari dalam. mata mengeluarkan kotoran."
+    },
+    {
+        "id": "D02",
+        "name": "katarak",
+        "aliases": ["bunga katarak", "lensa mata keruh", "katarak senilis", "katarak sekunder", "cataract", "cataracts"],
+        "description": "gangguan penglihatan yang disebabkan oleh keruhnya lensa mata. kondisi yang menyebabkan penglihatan kabur ini umum terjadi akibat pertambahan usia. katarak bisa terjadi pada salah satu atau kedua mata sekaligus. lensa mata yang biasanya jernih menjadi keruh sehingga menghalangi cahaya masuk ke dalam mata. seiring berjalannya usia, lensa mata yang jernih seperti kaca akan berubah menjadi keruh.",
+        "symptoms": "ada sesuatu yang menutupi mata. penglihatan tertutup. pandangan samar dan berkabut. mata sensitif saat melihat cahaya yang menyilaukan. muncul lingkaran cahaya saat melihat sumber cahaya. kesulitan melihat dengan jelas pada malam hari. warna terlihat pudar atau tidak cerah. objek terlihat ganda. ukuran lensa kacamata yang sering berubah. pandangan menjadi buram, berkabut, atau tampak redup. kesulitan melihat pada malam hari. mata menjadi lebih sensitif terhadap cahaya atau silau. membutuhkan pencahayaan yang lebih terang untuk membaca atau melakukan aktivitas sehari-hari. muncul lingkaran cahaya di sekitar sumber cahaya. sering mengganti ukuran kacamata atau lensa kontak karena penglihatan cepat berubah. warna terlihat memudar atau tampak menguning. terjadi penglihatan ganda pada salah satu mata. pandangan kabur seperti berkabut. warna di sekitar terlihat memudar. rasa silau saat melihat lampu mobil, matahari, atau lampu. melihat lingkaran di sekeliling cahaya. pandangan ganda. penurunan penglihatan di malam hari. sering mengganti ukuran kacamata. penglihatan buram."
+    },
+    {
+        "id": "D03",
+        "name": "iridosiklitis",
+        "aliases": ["iritis", "iridosiklitis primer", "iridocyclitis", "primary iridocyclitis"],
+        "description": "kondisi ketika bagian iris mata (bagian berwarna mata) dan badan siliaris (otot dan jaringan yang terlibat dalam memfokuskan mata) meradang. adanya peradangan pada iris dan badan siliar. kondisi ini dapat terjadi pada pasien dengan usia berapa pun, tetapi paling sering dialami oleh orang dewasa lanjut usia (lansia).",
+        "symptoms": "mata merah. mata yang memerah. rasa tidak nyaman atau sakit pada mata yang terinfeksi. ketidaknyamanan atau rasa sakit di mata yang terkena. kepekaan terhadap cahaya. sensitivitas atau sensitif terhadap cahaya. sensitif pada cahaya. penglihatan berkurang. mata bengkak di sekitar iris. sakit pada mata. mata berair. mata bernanah. fotofobia dan lingkaran di sekitar cahaya. pupil menyempit (miosis). penglihatan kabur atau menurunnya penglihatan. sakit kepala. floaters."
+    },
+    {
+        "id": "D04",
+        "name": "uveitis",
+        "aliases": ["uvea", "uveaitis", "uvea inflammation", "inflamasi uvea", "peradangan uvea", "radang uvea"],
+        "description": "peradangan pada uvea atau lapisan tengah mata. kondisi ini ditandai dengan kemerahan pada satu atau kedua mata, disertai nyeri dan penglihatan kabur. peradangan traktus uvea. peradangan pada lapisan uvea. nyeri yang terasa secara tiba-tiba disertai kemerahan pada mata. peradangan yang terjadi pada mata, tepatnya di bagian uvea yang terletak di lapisan tengah mata.",
+        "symptoms": "mata merah. nyeri mata. penglihatan kabur. mata menjadi sensitif terhadap cahaya. bintik-bintik hitam yang muncul di dalam lapang pandang. penurunan fungsi penglihatan. mata merah yang menetap. nyeri pada mata, bisa ringan hingga berat. sensitivitas tinggi terhadap cahaya atau silau (fotofobia). penglihatan kabur atau berkurang. floaters (bintik hitam mengambang di penglihatan). penurunan tajam penglihatan. penurunan pada daya penglihatannya, seperti pandangan yang menjadi buram. muncul nyeri di bagian mata. mata memerah. fotofobia (sensitif terhadap cahaya). penglihatan buram. produksi air mata berlebih. sakit pada mata, yang tidak kunjung hilang. pupil kecil dan perubahan pupil lainnya."
+    },
+    {
+        "id": "D05",
+        "name": "amaurosis",
+        "aliases": ["amaurosis fugax", "amaurosis kongenital leber", "buta monokular sementara"],
+        "description": "kondisi kehilangan penglihatan dalam periode waktu yang singkat. dapat terjadi pada satu atau kedua mata karena kurangnya aliran darah menuju retina mata. biasanya terjadi secara mendadak dan menghilang dalam waktu beberapa detik atau menit. kehilangan penglihatan secara tiba-tiba, parah, dan sementara baik pada satu maupun kedua mata. sumbatan pembuluh darah arteri pada retina. kehilangan penglihatan atau buta dalam periode waktu yang singkat.",
+        "symptoms": "kehilangan penglihatan secara tiba-tiba dan sementara. ada sesuatu yang menutupi kedua mata. seperti ada yang menarik bayangan dari mata. penglihatan hilang secara tiba-tiba seperti tirai jendela yang ditutup. sakit kepala, nyeri leher, penglihatan buram."
+    },
+    {
+        "id": "D06",
+        "name": "melanoma uvea",
+        "aliases": ["melanoma uveal", "melanoma okular"],
+        "description": "kanker yang memengaruhi uvea. kanker di uvea. tumor muncul dari sel-sel pigmen yang berada di dalam uvea dan memberi warna pada mata.",
+        "symptoms": "penglihatan kabur atau kehilangan penglihatan pada satu mata. penglihatan kabur, kehilangan penglihatan, dan fotopsia. bintik-bintik gelap pada iris (bagian mata yang berwarna). perubahan bentuk atau ukuran pupil. mata menonjol. kilatan cahaya atau bintik mengambang dalam penglihatan. nyeri atau kemerahan pada mata. penglihatan ganda, nyeri. persepsi kilatan cahaya di mata. pengurangan total bidang penglihatan. kehilangan penglihatan. sensasi adanya benda asing di bidang penglihatan. kemerahan, menonjol atau perpindahan mata. perubahan bentuk pupil. tekanan di dalam mata. metamorfopsia atau distorsi penglihatan."
+    },
+    {
+        "id": "D07",
+        "name": "episkleritis",
+        "aliases": ["radang episklera"],
+        "description": "peradangan pada jaringan tipis yang terletak di antara sklera dan konjungtiva mata. terjadi pada satu mata atau keduanya. peradangan (pembengkakan), iritasi, dan kemerahan pada episklera. pembuluh darah pada episklera mata menjadi lebih besar sehingga mata terlihat merah.",
+        "symptoms": "mata kemerahan serta terasa nyeri atau tidak nyaman. mata bengkak, terasa nyeri dan tidak nyaman, berair, lebih sensitif terhadap cahaya. terkadang disertai dengan benjolan kecil yang terasa nyeri. kemerahan dan iritasi di bagian putih mata. peradangan pada mata."
+    },
+    {
+        "id": "D08",
+        "name": "keratitis",
+        "aliases": ["ulkus kornea", "infeksiosa", "peradangan kornea", "radang kornea"],
+        "description": "peradangan pada kornea mata. kondisi ini umumnya ditandai dengan mata merah yang disertai nyeri. inflamasi pada kornea mata. kerusakan epitel kornea.",
+        "symptoms": "mata merah, nyeri, dan bengkak. mata gatal atau terasa seperti terbakar. mata menjadi sensitif terhadap cahaya. mata terus-menerus mengeluarkan air mata atau kotoran. rasa mengganjal di dalam mata. penglihatan kabur atau tidak fokus. sulit membuka mata. muncul sensasi seperti terbakar pada mata. mata sulit dibuka. mata berair dan mengeluarkan kotoran. penglihatan tidak fokus atau buram. sensasi mengganjal pada mata. tampak terbentuk hipopion (kumpulan nanah) pada mata. merasa silau. sensasi adanya benda kecil, seperti pasir di dalam mata. perubahan kualitas penglihatan, misalnya tidak fokus dalam melihat objek atau penurunan ketajaman penglihatan."
+    },
+    {
+        "id": "D09",
+        "name": "blefaritis",
+        "aliases": ["radang kelopak mata", "kelopak mata granular"],
+        "description": "peradangan di kelopak mata. peradangan pada tepi kelopak mata. peradangan pada mata yang melibatkan lipatan palpebra atau eyelid margin.",
+        "symptoms": "kelopak mata bengkak, kemerahan, dan terasa nyeri. kelopak mata membengkak, berwarna kemerahan, dan terasa gatal. mata merah, berair, atau mata kering. bulu mata dan tepi kelopak mata penuh dengan kotoran mata, terutama saat bangun tidur pada pagi hari. mata terasa mengganjal. mata kedutan. sensasi perih atau menyengat pada kelopak mata. pengelupasan kulit di sekitar mata. bulu mata rontok. penglihatan buram. sensitif terhadap cahaya. kelopak mata terasa gatal. mata bisa tampak berair atau bisa tampak kering. mata terasa berpasir dan panas. pengelupasan kulit di sekitar mata. bulu mata menjadi berkerak atau berminyak. tepi kelopak mata terlihat bengkak. kelopak mata menjadi lengket. mata menjadi sensitif terhadap sinar matahari. penglihatan tampak buram. pertumbuhan bulu mata yang tidak normal. tanpa disadari, mata menjadi lebih sering berkedip. tidak nyaman saat memakai lensa mata. sensasi benda asing di mata."
+    },
+    {
+        "id": "D10",
+        "name": "endoftalmitis",
+        "aliases": ["panoftalmitis", "endoftalmitis fakoanafilaktik", "endophthalmitis"],
+        "description": "peradangan di bagian dalam mata. peradangan berat yang terjadi pada seluruh jaringan intraocular yang mengenai dua dinding bola mata. peradangan intraokular yang biasanya disebabkan oleh infeksi dan dapat menyebabkan kebutaan permanen. peradangan di dalam bola mata yang umumnya disebabkan oleh infeksi.",
+        "symptoms": "fotofobia. nyeri pada bola mata. penurunan tajam penglihatan. nyeri kepala. mata terasa bengkak. kelopak mata bengkak, merah, dan kadang sulit untuk dibuka. mata merah, kabur, nyeri, dan disertai floaters.  demam, sakit kepala, nyeri mata yang disertai dengan pembengkakan, pembuluh darah yang bengkak atau melebar pada bagian putih mata, kaburnya penglihatan, serta sensitif terhadap cahaya. mata merah, sakit mata, keluar nanah dari mata, dan penglihatan kabur."
+    },
+    {
+        "id": "D11",
+        "name": "glaukoma",
+        "aliases": ["glaukoma maligna", "glaukoma sekunder", "glaukoma neovaskular", "glaukoma pigmentasi", "glaukoma eksfoliasi"],
+        "description": "kondisi mata yang merusak saraf optik. kerusakan pada saraf mata akibat tingginya tekanan di dalam bola mata. kerusakan di saraf mata akibat penumpukan cairan bola mata yang tidak dapat mengalir dengan baik. sumbatan pada saluran aqueous humour atau meningkatnya produksi cairan bola mata.",
+        "symptoms": "nyeri pada mata. sakit kepala. melihat bayangan lingkaran pada mata ketika melihat ke sekeliling cahaya. mata memerah. mual atau muntah. mata berkabut. penglihatan yang makin menyempit hingga akhirnya tidak dapat melihat objek sama sekali. mata terasa nyeri, maupun merasa ada tekanan pada mata. sensitivitas terhadap cahaya."
+    },
+    {
+        "id": "D12",
+        "name": "diplopia",
+        "aliases": ["penglihatan ganda", "diplopia monokular", "diplopia binokular"],
+        "description": "kondisi ketika mata melihat satu objek menjadi dua. penglihatan ganda. melihat dua gambar pada satu objek. melihat satu objek menjadi dua.",
+        "symptoms": "pandangan samar dan berkabut. penglihatan kabur dan sensitif terhadap cahaya. mata kering, perih dan gatal. sensasi seperti ada yang mengganjal di mata. posisi kedua mata tidak sejajar, mata juling. kelopak mata terkulai sebelah. mata tampak juling. nyeri ketika menggerakkan bola mata. sakit kepala. vertigo. mual. kelopak mata terkulai. sering memiringkan kepala ketika melihat suatu objek. salah satu atau kedua mata terlihat tidak sejajar, juling. pandangan kabur atau tidak jelas. nyeri saat menggerakkan mata. nyeri di sekitar mata, seperti alis atau pelipis. kelopak mata menurun. kelemahan pada mata atau area di sekitarnya. sakit kepala atau rasa berat di sekitar mata. mual dan pusing karena otak kesulitan memproses gambar ganda. kesulitan membaca atau fokus pada teks. mata sering terasa lelah. menyipitkan satu mata untuk mengurangi penglihatan ganda."
+    },
+    {
+        "id": "D13",
+        "name": "degenerasi makula",
+        "aliases": ["age related macular degeneration"],
+        "description": "gangguan penglihatan yang umumnya terjadi pada orang lanjut usia atau lansia. pandangan menjadi buram, terutama di bagian tengah penglihatan. penurunan fungsi salah satu bagian pada mata. berkaitan dengan bertambahnya usia dan cenderung dialami lansia.",
+        "symptoms": "pandangan buram di bagian tengah. muncul garis-garis atau distorsi pada penglihatan. kesulitan mengenali wajah seseorang. ketidakmampuan melihat dengan jelas pada ruangan atau tempat yang kurang cahaya. kesulitan melihat dalam gelap atau membutuhkan cahaya lebih terang untuk melihat. garis yang lurus terlihat bergelombang (distorsi penglihatan). sulit mengenali wajah. pandangan tampak berkabut. terdapat bintik hitam di tengah penglihatan."
+    },
+    {
+        "id": "D14",
+        "name": "pterigium",
+        "aliases": ["pterygium"],
+        "description": "tumbuhnya selaput pada bagian putih bola mata yang bisa mencapai kornea. pertumbuhan jaringan fibrovascular pada selaput bening mata yang dapat meluas hingga ke kornea.",
+        "symptoms": "tumbuhnya selaput pada bagian putih permukaan bola mata. mata merah. rasa gatal atau perih di area selaput. sensasi seperti ada yang mengganjal di mata jika selaput pterigium sudah terlalu tebal atau lebar. penglihatan terganggu. mata merah dan iritasi. sensasi terbakar atau gatal. mata berair. penglihatan kabur. sensasi ada benda asing di mata. penglihatan buram akibat kelengkungan kornea yang tidak merata."
+    },
+    {
+        "id": "D15",
+        "name": "kalazion",
+        "aliases": ["kista meibom", "kista kelopak mata", "kista tarsal", "granuloma konjungtiva"],
+        "description": "benjolan di kelopak mata yang muncul akibat penyumbatan pada kelenjar meibom. biasanya tampak kemerahan, berukuran kecil, tidak terasa nyeri. pembengkakan atau benjolan yang sebagian besar terdapat pada kelopak mata. benjolan merah yang terbentuk di kelopak mata. ",
+        "symptoms": "benjolan padat di kelopak mata yang tidak terasa nyeri. benjolan di bawah mata. penglihatan kabur bila benjolan cukup besar dan menekan bola mata. iritasi mata ringan. mata berair. mata iritasi. penglihatan kabur akibat benjolan yang membesar sehingga menekan bola mata. kelopak mata membengkak seluruhnya."
+    }
+]

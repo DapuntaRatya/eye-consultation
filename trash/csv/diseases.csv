@@ -1,0 +1,15 @@
+disease_id,nama_penyakit
+D01,edema_palpebra_inflamatoir
+D02,edema_palpebra_noninflamatoir
+D03,dermatitis_palpebra
+D04,blefaritis
+D05,blefaritis_ulserativa
+D06,blefaritis_nonulserativa
+D07,hordeolum_internum
+D08,hordeolum_eksternum
+D09,kalazion
+D10,keratitis_superfisial
+D11,konjungtivitis
+D12,superficial_keratitis
+D13,trikiasis
+D14,herpes_zoster_oftalmikus

@@ -1,0 +1,470 @@
+[
+    {
+        "disease": "Konjungtivitis",
+        "disease_url": "http://www.wikidata.org/entity/Q167844",
+        "symptom": "radang",
+        "symptom_url": "http://www.wikidata.org/entity/Q101991"
+    },
+    {
+        "disease": "Konjungtivitis",
+        "disease_url": "http://www.wikidata.org/entity/Q167844",
+        "symptom": "Mata merah (kedokteran)",
+        "symptom_url": "http://www.wikidata.org/entity/Q2610154"
+    },
+    {
+        "disease": "katarak",
+        "disease_url": "http://www.wikidata.org/entity/Q127724",
+        "symptom": "Gangguan penglihatan",
+        "symptom_url": "http://www.wikidata.org/entity/Q737460"
+    },
+    {
+        "disease": "katarak",
+        "disease_url": "http://www.wikidata.org/entity/Q127724",
+        "symptom": "Diplopia",
+        "symptom_url": "http://www.wikidata.org/entity/Q775940"
+    },
+    {
+        "disease": "katarak",
+        "disease_url": "http://www.wikidata.org/entity/Q127724",
+        "symptom": "glare",
+        "symptom_url": "http://www.wikidata.org/entity/Q72759"
+    },
+    {
+        "disease": "iridocyclitis",
+        "disease_url": "http://www.wikidata.org/entity/Q145790",
+        "symptom": "eye pain",
+        "symptom_url": "http://www.wikidata.org/entity/Q21077147"
+    },
+    {
+        "disease": "iridocyclitis",
+        "disease_url": "http://www.wikidata.org/entity/Q145790",
+        "symptom": "fotofobia",
+        "symptom_url": "http://www.wikidata.org/entity/Q281289"
+    },
+    {
+        "disease": "uveitis",
+        "disease_url": "http://www.wikidata.org/entity/Q280027",
+        "symptom": "radang",
+        "symptom_url": "http://www.wikidata.org/entity/Q101991"
+    },
+    {
+        "disease": "amaurosis",
+        "disease_url": "http://www.wikidata.org/entity/Q285787",
+        "symptom": "kebutaan",
+        "symptom_url": "http://www.wikidata.org/entity/Q10874"
+    },
+    {
+        "disease": "uveal melanoma",
+        "disease_url": "http://www.wikidata.org/entity/Q356372",
+        "symptom": "kebutaan",
+        "symptom_url": "http://www.wikidata.org/entity/Q10874"
+    },
+    {
+        "disease": "uveal melanoma",
+        "disease_url": "http://www.wikidata.org/entity/Q356372",
+        "symptom": "Gangguan penglihatan",
+        "symptom_url": "http://www.wikidata.org/entity/Q737460"
+    },
+    {
+        "disease": "achromatopsia",
+        "disease_url": "http://www.wikidata.org/entity/Q432396",
+        "symptom": "Nistagmus",
+        "symptom_url": "http://www.wikidata.org/entity/Q220989"
+    },
+    {
+        "disease": "achromatopsia",
+        "disease_url": "http://www.wikidata.org/entity/Q432396",
+        "symptom": "amblyopio",
+        "symptom_url": "http://www.wikidata.org/entity/Q207855"
+    },
+    {
+        "disease": "achromatopsia",
+        "disease_url": "http://www.wikidata.org/entity/Q432396",
+        "symptom": "fotofobia",
+        "symptom_url": "http://www.wikidata.org/entity/Q281289"
+    },
+    {
+        "disease": "allergic conjunctivitis",
+        "disease_url": "http://www.wikidata.org/entity/Q471521",
+        "symptom": "allergic response",
+        "symptom_url": "http://www.wikidata.org/entity/Q4732121"
+    },
+    {
+        "disease": "keratitis",
+        "disease_url": "http://www.wikidata.org/entity/Q757838",
+        "symptom": "radang",
+        "symptom_url": "http://www.wikidata.org/entity/Q101991"
+    },
+    {
+        "disease": "Blefaritis",
+        "disease_url": "http://www.wikidata.org/entity/Q845698",
+        "symptom": "radang",
+        "symptom_url": "http://www.wikidata.org/entity/Q101991"
+    },
+    {
+        "disease": "keratitis epitel",
+        "disease_url": "http://www.wikidata.org/entity/Q1117652",
+        "symptom": "punctate epithelial erosions",
+        "symptom_url": "http://www.wikidata.org/entity/Q7260020"
+    },
+    {
+        "disease": "Endoftalmitis",
+        "disease_url": "http://www.wikidata.org/entity/Q1294912",
+        "symptom": "radang",
+        "symptom_url": "http://www.wikidata.org/entity/Q101991"
+    },
+    {
+        "disease": "loiasis",
+        "disease_url": "http://www.wikidata.org/entity/Q1760607",
+        "symptom": "rasa sakit",
+        "symptom_url": "http://www.wikidata.org/entity/Q81938"
+    },
+    {
+        "disease": "loiasis",
+        "disease_url": "http://www.wikidata.org/entity/Q1760607",
+        "symptom": "Sembap",
+        "symptom_url": "http://www.wikidata.org/entity/Q152234"
+    },
+    {
+        "disease": "loiasis",
+        "disease_url": "http://www.wikidata.org/entity/Q1760607",
+        "symptom": "bisul",
+        "symptom_url": "http://www.wikidata.org/entity/Q164655"
+    },
+    {
+        "disease": "thelaziasis",
+        "disease_url": "http://www.wikidata.org/entity/Q2090711",
+        "symptom": "tear secretion",
+        "symptom_url": "http://www.wikidata.org/entity/Q12153824"
+    },
+    {
+        "disease": "thelaziasis",
+        "disease_url": "http://www.wikidata.org/entity/Q2090711",
+        "symptom": "sensasi",
+        "symptom_url": "http://www.wikidata.org/entity/Q3955369"
+    },
+    {
+        "disease": "thelaziasis",
+        "disease_url": "http://www.wikidata.org/entity/Q2090711",
+        "symptom": "Konjungtivitis",
+        "symptom_url": "http://www.wikidata.org/entity/Q167844"
+    },
+    {
+        "disease": "amaurosis fugax",
+        "disease_url": "http://www.wikidata.org/entity/Q2146228",
+        "symptom": "temporary blindness",
+        "symptom_url": "http://www.wikidata.org/entity/Q21110145"
+    },
+    {
+        "disease": "eye injury",
+        "disease_url": "http://www.wikidata.org/entity/Q2681162",
+        "symptom": "ocular changes",
+        "symptom_url": "http://www.wikidata.org/entity/Q21112553"
+    },
+    {
+        "disease": "flash blindness",
+        "disease_url": "http://www.wikidata.org/entity/Q3603152",
+        "symptom": "temporary blindness",
+        "symptom_url": "http://www.wikidata.org/entity/Q21110145"
+    },
+    {
+        "disease": "Mooren's ulcer",
+        "disease_url": "http://www.wikidata.org/entity/Q4003012",
+        "symptom": "radang",
+        "symptom_url": "http://www.wikidata.org/entity/Q101991"
+    },
+    {
+        "disease": "exudative vitreoretinopathy",
+        "disease_url": "http://www.wikidata.org/entity/Q5432936",
+        "symptom": "hemorrhage",
+        "symptom_url": "http://www.wikidata.org/entity/Q102186528"
+    },
+    {
+        "disease": "interstitial keratitis",
+        "disease_url": "http://www.wikidata.org/entity/Q6057162",
+        "symptom": "radang",
+        "symptom_url": "http://www.wikidata.org/entity/Q101991"
+    },
+    {
+        "disease": "Oguchi disease-1",
+        "disease_url": "http://www.wikidata.org/entity/Q7080278",
+        "symptom": "Mizuo\u2013Nakamura phenomenon",
+        "symptom_url": "http://www.wikidata.org/entity/Q6884891"
+    },
+    {
+        "disease": "retinal vasculitis",
+        "disease_url": "http://www.wikidata.org/entity/Q7316771",
+        "symptom": "radang",
+        "symptom_url": "http://www.wikidata.org/entity/Q101991"
+    },
+    {
+        "disease": "acute hemorrhagic conjunctivitis",
+        "disease_url": "http://www.wikidata.org/entity/Q11491562",
+        "symptom": "fotofobia",
+        "symptom_url": "http://www.wikidata.org/entity/Q281289"
+    },
+    {
+        "disease": "infantile cerebellar-retinal degeneration",
+        "disease_url": "http://www.wikidata.org/entity/Q18553533",
+        "symptom": "neonatal hypotonia",
+        "symptom_url": "http://www.wikidata.org/entity/Q16566386"
+    },
+    {
+        "disease": "infantile cerebellar-retinal degeneration",
+        "disease_url": "http://www.wikidata.org/entity/Q18553533",
+        "symptom": "retinal degeneration",
+        "symptom_url": "http://www.wikidata.org/entity/Q3043268"
+    },
+    {
+        "disease": "serous conjunctivitis except viral",
+        "disease_url": "http://www.wikidata.org/entity/Q18554031",
+        "symptom": "radang",
+        "symptom_url": "http://www.wikidata.org/entity/Q101991"
+    },
+    {
+        "disease": "episcleritis periodica fugax",
+        "disease_url": "http://www.wikidata.org/entity/Q18554242",
+        "symptom": "radang",
+        "symptom_url": "http://www.wikidata.org/entity/Q101991"
+    },
+    {
+        "disease": "scleroperikeratitis",
+        "disease_url": "http://www.wikidata.org/entity/Q18554619",
+        "symptom": "radang",
+        "symptom_url": "http://www.wikidata.org/entity/Q101991"
+    },
+    {
+        "disease": "scleromalacia perforans",
+        "disease_url": "http://www.wikidata.org/entity/Q18554713",
+        "symptom": "Nekrosis",
+        "symptom_url": "http://www.wikidata.org/entity/Q178069"
+    },
+    {
+        "disease": "dipetalonemiasis",
+        "disease_url": "http://www.wikidata.org/entity/Q18554757",
+        "symptom": "Nekrosis",
+        "symptom_url": "http://www.wikidata.org/entity/Q178069"
+    },
+    {
+        "disease": "sclerosing keratitis",
+        "disease_url": "http://www.wikidata.org/entity/Q18554762",
+        "symptom": "radang",
+        "symptom_url": "http://www.wikidata.org/entity/Q101991"
+    },
+    {
+        "disease": "nodular episcleritis",
+        "disease_url": "http://www.wikidata.org/entity/Q18557538",
+        "symptom": "radang",
+        "symptom_url": "http://www.wikidata.org/entity/Q101991"
+    },
+    {
+        "disease": "fusion with defective stereopsis",
+        "disease_url": "http://www.wikidata.org/entity/Q18967299",
+        "symptom": "Q25387291",
+        "symptom_url": "http://www.wikidata.org/entity/Q25387291"
+    },
+    {
+        "disease": "Severe X-linked intellectual disability, Gustavson type",
+        "disease_url": "http://www.wikidata.org/entity/Q19703046",
+        "symptom": "Kehilangan pendengaran",
+        "symptom_url": "http://www.wikidata.org/entity/Q16035842"
+    },
+    {
+        "disease": "Severe X-linked intellectual disability, Gustavson type",
+        "disease_url": "http://www.wikidata.org/entity/Q19703046",
+        "symptom": "disabilitas intelektual",
+        "symptom_url": "http://www.wikidata.org/entity/Q183560"
+    },
+    {
+        "disease": "Severe X-linked intellectual disability, Gustavson type",
+        "disease_url": "http://www.wikidata.org/entity/Q19703046",
+        "symptom": "Mikrosefalus",
+        "symptom_url": "http://www.wikidata.org/entity/Q431643"
+    },
+    {
+        "disease": "Severe X-linked intellectual disability, Gustavson type",
+        "disease_url": "http://www.wikidata.org/entity/Q19703046",
+        "symptom": "optic atrophy",
+        "symptom_url": "http://www.wikidata.org/entity/Q3629049"
+    },
+    {
+        "disease": "Severe X-linked intellectual disability, Gustavson type",
+        "disease_url": "http://www.wikidata.org/entity/Q19703046",
+        "symptom": "Epilepsi",
+        "symptom_url": "http://www.wikidata.org/entity/Q41571"
+    },
+    {
+        "disease": "autosomal dominant cerebellar ataxia, deafness and narcolepsy",
+        "disease_url": "http://www.wikidata.org/entity/Q21097765",
+        "symptom": "tuli",
+        "symptom_url": "http://www.wikidata.org/entity/Q12133"
+    },
+    {
+        "disease": "autosomal dominant cerebellar ataxia, deafness and narcolepsy",
+        "disease_url": "http://www.wikidata.org/entity/Q21097765",
+        "symptom": "Narkolepsi",
+        "symptom_url": "http://www.wikidata.org/entity/Q189561"
+    },
+    {
+        "disease": "spinocerebellar ataxia type 28",
+        "disease_url": "http://www.wikidata.org/entity/Q21097868",
+        "symptom": "Ptosis kelopak mata",
+        "symptom_url": "http://www.wikidata.org/entity/Q622427"
+    },
+    {
+        "disease": "corneal opacity",
+        "disease_url": "http://www.wikidata.org/entity/Q21110038",
+        "symptom": "kebutaan",
+        "symptom_url": "http://www.wikidata.org/entity/Q10874"
+    },
+    {
+        "disease": "autosomal dominant osteopetrosis 2",
+        "disease_url": "http://www.wikidata.org/entity/Q32144976",
+        "symptom": "bisul",
+        "symptom_url": "http://www.wikidata.org/entity/Q164655"
+    },
+    {
+        "disease": "spinocerebellar ataxia, autosomal recessive 1",
+        "disease_url": "http://www.wikidata.org/entity/Q55345782",
+        "symptom": "choreatic disease",
+        "symptom_url": "http://www.wikidata.org/entity/Q1076421"
+    },
+    {
+        "disease": "spinocerebellar ataxia, autosomal recessive 1",
+        "disease_url": "http://www.wikidata.org/entity/Q55345782",
+        "symptom": "oculomotor apraxia",
+        "symptom_url": "http://www.wikidata.org/entity/Q2074059"
+    },
+    {
+        "disease": "spinocerebellar ataxia, autosomal recessive 1",
+        "disease_url": "http://www.wikidata.org/entity/Q55345782",
+        "symptom": "tremor",
+        "symptom_url": "http://www.wikidata.org/entity/Q223907"
+    },
+    {
+        "disease": "spinocerebellar ataxia, autosomal recessive 1",
+        "disease_url": "http://www.wikidata.org/entity/Q55345782",
+        "symptom": "cerebellar ataxia",
+        "symptom_url": "http://www.wikidata.org/entity/Q154709"
+    },
+    {
+        "disease": "spinocerebellar ataxia, autosomal recessive 1",
+        "disease_url": "http://www.wikidata.org/entity/Q55345782",
+        "symptom": "juling",
+        "symptom_url": "http://www.wikidata.org/entity/Q179951"
+    },
+    {
+        "disease": "spinocerebellar ataxia, autosomal recessive 1",
+        "disease_url": "http://www.wikidata.org/entity/Q55345782",
+        "symptom": "kerusakan saraf tepi",
+        "symptom_url": "http://www.wikidata.org/entity/Q945238"
+    },
+    {
+        "disease": "spinocerebellar ataxia, autosomal recessive 1",
+        "disease_url": "http://www.wikidata.org/entity/Q55345782",
+        "symptom": "dystonia",
+        "symptom_url": "http://www.wikidata.org/entity/Q906492"
+    },
+    {
+        "disease": "spinocerebellar ataxia, autosomal recessive 1",
+        "disease_url": "http://www.wikidata.org/entity/Q55345782",
+        "symptom": "cerebellar atrophy",
+        "symptom_url": "http://www.wikidata.org/entity/Q29643762"
+    },
+    {
+        "disease": "mucopolysaccharidosis Ih",
+        "disease_url": "http://www.wikidata.org/entity/Q102293344",
+        "symptom": "Hepatosplenomegali",
+        "symptom_url": "http://www.wikidata.org/entity/Q1260186"
+    },
+    {
+        "disease": "mucopolysaccharidosis Ih/s",
+        "disease_url": "http://www.wikidata.org/entity/Q102293916",
+        "symptom": "Hepatosplenomegali",
+        "symptom_url": "http://www.wikidata.org/entity/Q1260186"
+    },
+    {
+        "disease": "Lipaemia retinalis",
+        "disease_url": "http://www.wikidata.org/entity/Q111681631",
+        "symptom": "tak berwarna",
+        "symptom_url": "http://www.wikidata.org/entity/Q11567495"
+    },
+    {
+        "disease": "Diplocoria",
+        "disease_url": "http://www.wikidata.org/entity/Q136524882",
+        "symptom": "fotofobia",
+        "symptom_url": "http://www.wikidata.org/entity/Q281289"
+    },
+    {
+        "disease": "penyakit Hansen",
+        "disease_url": "http://www.wikidata.org/entity/Q36956",
+        "symptom": "dystrophy",
+        "symptom_url": "http://www.wikidata.org/entity/Q4162411"
+    },
+    {
+        "disease": "penyakit Hansen",
+        "disease_url": "http://www.wikidata.org/entity/Q36956",
+        "symptom": "Perforasi septum hidung",
+        "symptom_url": "http://www.wikidata.org/entity/Q3899830"
+    },
+    {
+        "disease": "penyakit Hansen",
+        "disease_url": "http://www.wikidata.org/entity/Q36956",
+        "symptom": "depigmentation",
+        "symptom_url": "http://www.wikidata.org/entity/Q3705665"
+    },
+    {
+        "disease": "penyakit Hansen",
+        "disease_url": "http://www.wikidata.org/entity/Q36956",
+        "symptom": "hypoesthesia",
+        "symptom_url": "http://www.wikidata.org/entity/Q1641556"
+    },
+    {
+        "disease": "penyakit Hansen",
+        "disease_url": "http://www.wikidata.org/entity/Q36956",
+        "symptom": "Atrofi otot",
+        "symptom_url": "http://www.wikidata.org/entity/Q1557686"
+    },
+    {
+        "disease": "penyakit Hansen",
+        "disease_url": "http://www.wikidata.org/entity/Q36956",
+        "symptom": "polyneuropathy",
+        "symptom_url": "http://www.wikidata.org/entity/Q1502312"
+    },
+    {
+        "disease": "penyakit Hansen",
+        "disease_url": "http://www.wikidata.org/entity/Q36956",
+        "symptom": "contracture",
+        "symptom_url": "http://www.wikidata.org/entity/Q1480291"
+    },
+    {
+        "disease": "penyakit Hansen",
+        "disease_url": "http://www.wikidata.org/entity/Q36956",
+        "symptom": "parestesia",
+        "symptom_url": "http://www.wikidata.org/entity/Q769220"
+    },
+    {
+        "disease": "penyakit Hansen",
+        "disease_url": "http://www.wikidata.org/entity/Q36956",
+        "symptom": "Mutilasi",
+        "symptom_url": "http://www.wikidata.org/entity/Q767568"
+    },
+    {
+        "disease": "penyakit Hansen",
+        "disease_url": "http://www.wikidata.org/entity/Q36956",
+        "symptom": "keratitis",
+        "symptom_url": "http://www.wikidata.org/entity/Q757838"
+    },
+    {
+        "disease": "penyakit Hansen",
+        "disease_url": "http://www.wikidata.org/entity/Q36956",
+        "symptom": "Lagoftalmus",
+        "symptom_url": "http://www.wikidata.org/entity/Q620918"
+    },
+    {
+        "disease": "penyakit Hansen",
+        "disease_url": "http://www.wikidata.org/entity/Q36956",
+        "symptom": "Hidung berdarah",
+        "symptom_url": "http://www.wikidata.org/entity/Q202013"
+    }
+]

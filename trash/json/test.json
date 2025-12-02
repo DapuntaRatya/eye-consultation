@@ -1,0 +1,38 @@
+{
+  "disease_id": "Q167844",
+  "nama_penyakit": "konjungtivitis",
+  "alias_penyakit": [
+    "conjunctivitis",
+    "radang selaput mata",
+    "pinkeye",
+    "pink eye",
+    "madras eye",
+    "conjunctivaitis",
+    "conjunctiva inflammation"
+  ],
+  "deskripsi_penyakit": [
+    "peradangan selaput mata",
+    "inflammation of the outermost layer of the eye and the inner surface of the eyelids"
+  ],
+  "symptom_ids": ["Q101991", "Q2610154"],
+  "symptom_names": [
+    "radang",
+    "inflammation",
+    "mata merah",
+    "red eye"
+  ],
+  "symptom_aliases": [
+    "inflamasi",
+    "peradangan",
+    "hyperchemokinemia",
+    "inflammatory reaction",
+    "conjunctival injection"
+  ],
+  "symptom_descriptions": [
+    "respons dari suatu organisme terhadap patogen dan gangguan mekanis dalam jaringan",
+    "berupa rangkaian reaksi yang terjadi pada tempat jaringan yang mengalami cedera",
+    "signs of activation of the immune system",
+    "type of eye disease"
+  ],
+  "teks_profil_nlp": "konjungtivitis. Alias: conjunctivitis, radang selaput mata, pinkeye, pink eye, madras eye, conjunctivaitis, conjunctiva inflammation. Deskripsi penyakit: peradangan selaput mata. inflammation of the outermost layer of the eye and the inner surface of the eyelids. Nama gejala terkait: radang, inflammation, mata merah, red eye. Alias gejala: inflamasi, peradangan, hyperchemokinemia, inflammatory reaction, conjunctival injection. Deskripsi gejala: respons dari suatu organisme terhadap patogen dan gangguan mekanis dalam jaringan. berupa rangkaian reaksi yang terjadi pada tempat jaringan yang mengalami cedera. signs of activation of the immune system. type of eye disease"
+}

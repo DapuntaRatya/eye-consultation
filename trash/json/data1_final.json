@@ -1,0 +1,1221 @@
+[
+    {
+        "disease_data": {
+            "disease_id": "Q167844",
+            "disease_name": [
+                "konjungtivitis",
+                "conjunctivitis"
+            ],
+            "disease_alias": [
+                "conjunctivitis",
+                "radang_selaput_mata",
+                "pinkeye",
+                "pink_eye",
+                "madras_eye",
+                "conjunctivaitis",
+                "conjunctiva_inflammation"
+            ],
+            "disease_description": [
+                "peradangan_selaput_mata",
+                "inflammation_of_the_outermost_layer_of_the_eye_and_the_inner_surface_of_the_eyelids"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q101991",
+                "symptom_name": [
+                    "radang",
+                    "inflammation"
+                ],
+                "symptom_alias": [
+                    "inflamasi",
+                    "peradangan",
+                    "hyperchemokinemia",
+                    "inflammatory_reaction"
+                ],
+                "symptom_description": [
+                    "respons dari suatu organisme terhadap patogen dan gangguan mekanis dalam jaringan",
+                    "berupa rangkaian reaksi yang terjadi pada tempat jaringan yang mengalami cedera",
+                    "signs of activation of the immune system"
+                ]
+            },
+            {
+                "symptom_id": "Q2610154",
+                "symptom_name": [
+                    "mata_merah",
+                    "red_eye"
+                ],
+                "symptom_alias": [
+                    "conjunctival_injection"
+                ],
+                "symptom_description": [
+                    "type of eye disease"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q127724",
+            "disease_name": [
+                "katarak",
+                "cataract"
+            ],
+            "disease_alias": [
+                "cataracts"
+            ],
+            "disease_description": [
+                "gangguan_penglihatan_karena_lensa_mata_keruh",
+                "clouding_of_the_lens_inside_the_eye;_which_leads_to_low_vision"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q737460",
+                "symptom_name": [
+                    "gangguan_penglihatan",
+                    "visual_impairment"
+                ],
+                "symptom_alias": [
+                    "vision_impairment",
+                    "impaired_vision",
+                    "visual_impairments",
+                    "visual_disability",
+                    "visual_disabilities"
+                ],
+                "symptom_description": [
+                    "kurangnya kemampuan melihat",
+                    "decreased ability to see"
+                ]
+            },
+            {
+                "symptom_id": "Q775940",
+                "symptom_name": [
+                    "diplopia",
+                    "diplopia"
+                ],
+                "symptom_alias": [
+                    "double_vision",
+                    "diplopia_(disorder)"
+                ],
+                "symptom_description": [
+                    "penglihatan ganda",
+                    "human disease"
+                ]
+            },
+            {
+                "symptom_id": "Q72759",
+                "symptom_name": [
+                    "glare"
+                ],
+                "symptom_alias": [],
+                "symptom_description": [
+                    "visual phenomenon where there is difficulty of seeing in presence of disturbance from a bright light"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q145790",
+            "disease_name": [
+                "iridocyclitis"
+            ],
+            "disease_alias": [
+                "iridocyclitis",
+                "primary_iridocyclitis"
+            ],
+            "disease_description": [
+                "human disease"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q21077147",
+                "symptom_name": [
+                    "eye_pain"
+                ],
+                "symptom_alias": [
+                    "aching_eyes",
+                    "eye_ache",
+                    "sore_eyes",
+                    "eye_pain",
+                    "ophthomalgia",
+                    "ocular_pain"
+                ],
+                "symptom_description": [
+                    "medical symptom"
+                ]
+            },
+            {
+                "symptom_id": "Q281289",
+                "symptom_name": [
+                    "fotofobia",
+                    "photophobia"
+                ],
+                "symptom_alias": [],
+                "symptom_description": [
+                    "gangguan pada mata",
+                    "medical condition"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q280027",
+            "disease_name": [
+                "uveitis"
+            ],
+            "disease_alias": [
+                "uveaitis",
+                "uveitis",
+                "uvea_inflammation"
+            ],
+            "disease_description": [
+                "human disease"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q101991",
+                "symptom_name": [
+                    "radang",
+                    "inflammation"
+                ],
+                "symptom_alias": [
+                    "inflamasi",
+                    "peradangan",
+                    "hyperchemokinemia",
+                    "inflammatory_reaction"
+                ],
+                "symptom_description": [
+                    "respons dari suatu organisme terhadap patogen dan gangguan mekanis dalam jaringan",
+                    "berupa rangkaian reaksi yang terjadi pada tempat jaringan yang mengalami cedera",
+                    "signs of activation of the immune system"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q285787",
+            "disease_name": [
+                "amaurosis"
+            ],
+            "disease_alias": [],
+            "disease_description": [
+                "loss_of_vision"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q10874",
+                "symptom_name": [
+                    "kebutaan",
+                    "blindness"
+                ],
+                "symptom_alias": [
+                    "blind",
+                    "being_blind",
+                    "sightlessness"
+                ],
+                "symptom_description": [
+                    "complete or nearly complete lack of vision; visual acuity worse than 3/60"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q356372",
+            "disease_name": [
+                "uveal_melanoma"
+            ],
+            "disease_alias": [
+                "melanoma_of_uvea",
+                "melanoma;_uveal"
+            ],
+            "disease_description": [
+                "uveal cancer that has material basis in uvea pigment cells"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q10874",
+                "symptom_name": [
+                    "kebutaan",
+                    "blindness"
+                ],
+                "symptom_alias": [
+                    "blind",
+                    "being_blind",
+                    "sightlessness"
+                ],
+                "symptom_description": [
+                    "complete or nearly complete lack of vision; visual acuity worse than 3/60"
+                ]
+            },
+            {
+                "symptom_id": "Q737460",
+                "symptom_name": [
+                    "gangguan_penglihatan",
+                    "visual_impairment"
+                ],
+                "symptom_alias": [
+                    "vision_impairment",
+                    "impaired_vision",
+                    "visual_impairments",
+                    "visual_disability",
+                    "visual_disabilities"
+                ],
+                "symptom_description": [
+                    "kurangnya kemampuan melihat",
+                    "decreased ability to see"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q432396",
+            "disease_name": [
+                "achromatopsia"
+            ],
+            "disease_alias": [
+                "achm",
+                "monochromatism",
+                "monochromacy",
+                "complete_color_blindness",
+                "total_color_blindness",
+                "rod_monochromacy",
+                "rod_monochromatism",
+                "pingelapese_blindness",
+                "complete_or_incomplete_color_blindness",
+                "rod_monochromacy",
+                "rod_monochromatism",
+                "typical_achromatopsia",
+                "complete_achromatopsia"
+            ],
+            "disease_description": [
+                "human_illness;_a_type_of_color_blindness"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q220989",
+                "symptom_name": [
+                    "nistagmus",
+                    "nystagmus"
+                ],
+                "symptom_alias": [],
+                "symptom_description": [
+                    "condition of involuntary eye movement"
+                ]
+            },
+            {
+                "symptom_id": "Q207855",
+                "symptom_name": [
+                    "amblyopio",
+                    "amblyopia"
+                ],
+                "symptom_alias": [
+                    "suppression_amblyopia",
+                    "lazy_eye"
+                ],
+                "symptom_description": [
+                    "human disease"
+                ]
+            },
+            {
+                "symptom_id": "Q281289",
+                "symptom_name": [
+                    "fotofobia",
+                    "photophobia"
+                ],
+                "symptom_alias": [],
+                "symptom_description": [
+                    "gangguan pada mata",
+                    "medical condition"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q471521",
+            "disease_name": [
+                "allergic_conjunctivitis"
+            ],
+            "disease_alias": [
+                "allergic_form_of_conjunctivitis_(disease)",
+                "allergic_conjunctivitis",
+                "atopic_conjunctivitis",
+                "conjunctivitis;_allergic"
+            ],
+            "disease_description": [
+                "chronic conjunctivitis that is an inflammation of the conjunctiva"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q4732121",
+                "symptom_name": [
+                    "allergic_response"
+                ],
+                "symptom_alias": [
+                    "allergic_reaction"
+                ],
+                "symptom_description": [
+                    "symptom of an allergy"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q757838",
+            "disease_name": [
+                "keratitis",
+                "keratitis"
+            ],
+            "disease_alias": [
+                "cornea_inflammation",
+                "corneaitis",
+                "corneal_inflammation"
+            ],
+            "disease_description": [
+                "keratitis adalah salah satu penyakit mata",
+                "corneal disease that is characterized by inflammation of the cornea."
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q101991",
+                "symptom_name": [
+                    "radang",
+                    "inflammation"
+                ],
+                "symptom_alias": [
+                    "inflamasi",
+                    "peradangan",
+                    "hyperchemokinemia",
+                    "inflammatory_reaction"
+                ],
+                "symptom_description": [
+                    "respons dari suatu organisme terhadap patogen dan gangguan mekanis dalam jaringan",
+                    "berupa rangkaian reaksi yang terjadi pada tempat jaringan yang mengalami cedera",
+                    "signs of activation of the immune system"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q845698",
+            "disease_name": [
+                "blefaritis",
+                "blepharitis"
+            ],
+            "disease_alias": [
+                "infective_dermatitis_of_eyelid_of_types_resulting_in_deformity",
+                "infective_eyelid_dermatitis_of_types_resulting_in_deformity_(disorder)",
+                "eyelid_inflammation",
+                "eyeliditis"
+            ],
+            "disease_description": [
+                "eyelid disease that is characterized by often chronic inflammation of the eyelid",
+                "generally the part where eyelashes grow"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q101991",
+                "symptom_name": [
+                    "radang",
+                    "inflammation"
+                ],
+                "symptom_alias": [
+                    "inflamasi",
+                    "peradangan",
+                    "hyperchemokinemia",
+                    "inflammatory_reaction"
+                ],
+                "symptom_description": [
+                    "respons dari suatu organisme terhadap patogen dan gangguan mekanis dalam jaringan",
+                    "berupa rangkaian reaksi yang terjadi pada tempat jaringan yang mengalami cedera",
+                    "signs of activation of the immune system"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q1117652",
+            "disease_name": [
+                "keratitis_epitel",
+                "thygesons_superficial_punctate_keratopathy"
+            ],
+            "disease_alias": [
+                "keratitis",
+                "thygeson_superficial_punctate_keratitis",
+                "punctate_keratitis",
+                "punctate_epithelial_keratoconjunctivitis"
+            ],
+            "disease_description": [
+                "penyakit_mata",
+                "disease_of_the_eyes"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q7260020",
+                "symptom_name": [
+                    "punctate_epithelial_erosions"
+                ],
+                "symptom_alias": [],
+                "symptom_description": [
+                    "medical condition"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q1294912",
+            "disease_name": [
+                "endoftalmitis",
+                "endophthalmitis"
+            ],
+            "disease_alias": [],
+            "disease_description": [
+                "globe disease that is characterized by inflammation of the inside of the eye"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q101991",
+                "symptom_name": [
+                    "radang",
+                    "inflammation"
+                ],
+                "symptom_alias": [
+                    "inflamasi",
+                    "peradangan",
+                    "hyperchemokinemia",
+                    "inflammatory_reaction"
+                ],
+                "symptom_description": [
+                    "respons dari suatu organisme terhadap patogen dan gangguan mekanis dalam jaringan",
+                    "berupa rangkaian reaksi yang terjadi pada tempat jaringan yang mengalami cedera",
+                    "signs of activation of the immune system"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q1760607",
+            "disease_name": [
+                "loiasis"
+            ],
+            "disease_alias": [
+                "loa_loa_filariasis",
+                "african_eye_worm"
+            ],
+            "disease_description": [
+                "human disease"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q81938",
+                "symptom_name": [
+                    "rasa_sakit",
+                    "pain"
+                ],
+                "symptom_alias": [
+                    "ache"
+                ],
+                "symptom_description": [
+                    "type of unpleasant feeling"
+                ]
+            },
+            {
+                "symptom_id": "Q152234",
+                "symptom_name": [
+                    "sembap",
+                    "edema"
+                ],
+                "symptom_alias": [
+                    "edema",
+                    "sembab",
+                    "dropsy",
+                    "hydropsy",
+                    "oedema",
+                    "œdema"
+                ],
+                "symptom_description": [
+                    "meningkatnya volume cairan di luar sel (ekstraseluler) dan di luar pembuluh darah (ekstravaskular) disertai dengan penimbunan di jaringan serosa.",
+                    "abnormal accumulation of fluid in the interstitium"
+                ]
+            },
+            {
+                "symptom_id": "Q164655",
+                "symptom_name": [
+                    "bisul",
+                    "abscess"
+                ],
+                "symptom_alias": [
+                    "abses",
+                    "boil"
+                ],
+                "symptom_description": [
+                    "localized collection of pus that has built up within the tissue of the body"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q2090711",
+            "disease_name": [
+                "thelaziasis"
+            ],
+            "disease_alias": [],
+            "disease_description": [
+                "disease"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q12153824",
+                "symptom_name": [
+                    "tear_secretion"
+                ],
+                "symptom_alias": [
+                    "go:0070075",
+                    "lacrimation",
+                    "lachrymation",
+                    "tear_production"
+                ],
+                "symptom_description": [
+                    "release of the aqueous layer of the tear film from the lacrimal glands"
+                ]
+            },
+            {
+                "symptom_id": "Q3955369",
+                "symptom_name": [
+                    "sensasi",
+                    "sensation"
+                ],
+                "symptom_alias": [
+                    "sensasi"
+                ],
+                "symptom_description": [
+                    "deteksi tubuh atas rangsangan internal atau eksternal",
+                    "bodys detection of external or internal stimulation"
+                ]
+            },
+            {
+                "symptom_id": "Q167844",
+                "symptom_name": [
+                    "konjungtivitis",
+                    "conjunctivitis"
+                ],
+                "symptom_alias": [
+                    "conjunctivitis",
+                    "radang_selaput_mata",
+                    "pinkeye",
+                    "pink_eye",
+                    "madras_eye",
+                    "conjunctivaitis",
+                    "conjunctiva_inflammation"
+                ],
+                "symptom_description": [
+                    "peradangan selaput mata",
+                    "inflammation of the outermost layer of the eye and the inner surface of the eyelids"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q2146228",
+            "disease_name": [
+                "amaurosis_fugax"
+            ],
+            "disease_alias": [
+                "transient_loss_of_vision"
+            ],
+            "disease_description": [
+                "painless temporary loss of vision in one or both eyes"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q21110145",
+                "symptom_name": [
+                    "temporary_blindness"
+                ],
+                "symptom_alias": [
+                    "transient_visual_loss"
+                ],
+                "symptom_description": [
+                    "transient loss of ability to see"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q2681162",
+            "disease_name": [
+                "eye_injury"
+            ],
+            "disease_alias": [
+                "eye_damage",
+                "eye_injuries"
+            ],
+            "disease_description": [
+                "medical_condition"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q21112553",
+                "symptom_name": [
+                    "ocular_changes"
+                ],
+                "symptom_alias": [
+                    "ocular_lesion",
+                    "eye_manifestation",
+                    "eye_manifestations"
+                ],
+                "symptom_description": [
+                    "eye manifestation of non-eye diseases"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q3603152",
+            "disease_name": [
+                "flash_blindness"
+            ],
+            "disease_alias": [],
+            "disease_description": [
+                "temporary blindness after a flash"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q21110145",
+                "symptom_name": [
+                    "temporary_blindness"
+                ],
+                "symptom_alias": [
+                    "transient_visual_loss"
+                ],
+                "symptom_description": [
+                    "transient loss of ability to see"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q4003012",
+            "disease_name": [
+                "moorens_ulcer"
+            ],
+            "disease_alias": [
+                "mooren_ulcer",
+                "moorens_ulcer_(disorder)"
+            ],
+            "disease_description": [
+                "human disease"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q101991",
+                "symptom_name": [
+                    "radang",
+                    "inflammation"
+                ],
+                "symptom_alias": [
+                    "inflamasi",
+                    "peradangan",
+                    "hyperchemokinemia",
+                    "inflammatory_reaction"
+                ],
+                "symptom_description": [
+                    "respons dari suatu organisme terhadap patogen dan gangguan mekanis dalam jaringan",
+                    "berupa rangkaian reaksi yang terjadi pada tempat jaringan yang mengalami cedera",
+                    "signs of activation of the immune system"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q5432936",
+            "disease_name": [
+                "exudative_vitreoretinopathy"
+            ],
+            "disease_alias": [
+                "fevr",
+                "familial_exudative_vitreoretinopathy",
+                "criswick-schepens_syndrome"
+            ],
+            "disease_description": [
+                "retinal_vascular_disease_characterized_by_the_prevention_of_blood_vessel_formation_at_the_edges_of_the_retina_and_the_hemorrhage_of_the_blood_vessels_in_the_retina"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q102186528",
+                "symptom_name": [
+                    "hemorrhage"
+                ],
+                "symptom_alias": [],
+                "symptom_description": [
+                    "bleeding_as_cardiovascular_system_symptom"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q6057162",
+            "disease_name": [
+                "interstitial_keratitis"
+            ],
+            "disease_alias": [],
+            "disease_description": [
+                "human_disease"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q101991",
+                "symptom_name": [
+                    "radang",
+                    "inflammation"
+                ],
+                "symptom_alias": [
+                    "inflamasi",
+                    "peradangan",
+                    "hyperchemokinemia",
+                    "inflammatory_reaction"
+                ],
+                "symptom_description": [
+                    "respons_dari_suatu_organisme_terhadap_patogen_dan_gangguan_mekanis_dalam_jaringan;_berupa_rangkaian_reaksi_yang_terjadi_pada_tempat_jaringan_yang_mengalami_cedera",
+                    "signs_of_activation_of_the_immune_system"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q7316771",
+            "disease_name": [
+                "retinal_vasculitis"
+            ],
+            "disease_alias": [
+                "retinal_vasculitis_(disorder)",
+                "retinal_vasculitis_nos_(disorder)",
+                "retinal_vasculitis"
+            ],
+            "disease_description": [
+                "human_disease"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q101991",
+                "symptom_name": [
+                    "radang",
+                    "inflammation"
+                ],
+                "symptom_alias": [
+                    "inflamasi",
+                    "peradangan",
+                    "hyperchemokinemia",
+                    "inflammatory_reaction"
+                ],
+                "symptom_description": [
+                    "respons_dari_suatu_organisme_terhadap_patogen_dan_gangguan_mekanis_dalam_jaringan;_berupa_rangkaian_reaksi_yang_terjadi_pada_tempat_jaringan_yang_mengalami_cedera",
+                    "signs_of_activation_of_the_immune_system"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q11491562",
+            "disease_name": [
+                "acute_hemorrhagic_conjunctivitis"
+            ],
+            "disease_alias": [
+                "apollo_disease",
+                "epidemic_hemorrhagic_conjunctivitis",
+                "viral_conjunctivitis"
+            ],
+            "disease_description": [
+                "human_disease"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q281289",
+                "symptom_name": [
+                    "fotofobia",
+                    "photophobia"
+                ],
+                "symptom_alias": [],
+                "symptom_description": [
+                    "gangguan_pada_mata",
+                    "medical_condition"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q18553239",
+            "disease_name": [
+                "baylisascariasis"
+            ],
+            "disease_alias": [
+                "raccoon_roundworm_infection"
+            ],
+            "disease_description": [
+                "human_disease"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q10874",
+                "symptom_name": [
+                    "kebutaan",
+                    "blindness"
+                ],
+                "symptom_alias": [
+                    "blind",
+                    "being_blind",
+                    "sightlessness"
+                ],
+                "symptom_description": [
+                    "complete_or_nearly_complete_lack_of_vision;_visual_acuity_worse_than_3/60"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q18553533",
+            "disease_name": [
+                "infantile_cerebellar-retinal_degeneration"
+            ],
+            "disease_alias": [
+                "infantile_cerebellar-retinal_degeneration;_icrd",
+                "infantile_cerebellar_retinal_degeneration",
+                "infantile_cerebellar-retinal_degeneration",
+                "icrd"
+            ],
+            "disease_description": [
+                "neurodegenerative_disease_that_is_characterized_by_onset_between_ages_2_and_6_months_of_truncal_hypotonia;_athetosis;_seizures;_and_ophthalmologic_abnormalities;_particularly_optic_atrophy_and_retinal_degeneration"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q16566386",
+                "symptom_name": [
+                    "neonatal_hypotonia"
+                ],
+                "symptom_alias": [
+                    "floppy_baby_syndrome",
+                    "amyotonia_congenita",
+                    "oppenheims_disease",
+                    "floppy_infant_syndrome"
+                ],
+                "symptom_description": [
+                    "medical_condition"
+                ]
+            },
+            {
+                "symptom_id": "Q3043268",
+                "symptom_name": [
+                    "retinal_degeneration"
+                ],
+                "symptom_alias": [
+                    "retina_degeneration",
+                    "degeneration_of_retina",
+                    "retina;_degeneration_of"
+                ],
+                "symptom_description": [
+                    "retinal_disease_that_is_characterized_by_deterioration_of_the_retina_caused_by_the_progressive_and_eventual_death_of_the_cells_of_the_retina"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q18554031",
+            "disease_name": [
+                "serous_conjunctivitis_except_viral"
+            ],
+            "disease_alias": [
+                "serous_conjunctivitis;_except_viral_(disorder)",
+                "serous_conjunctivitis;_except_viral"
+            ],
+            "disease_description": [
+                "human_disease"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q101991",
+                "symptom_name": [
+                    "radang",
+                    "inflammation"
+                ],
+                "symptom_alias": [
+                    "inflamasi",
+                    "peradangan",
+                    "hyperchemokinemia",
+                    "inflammatory_reaction"
+                ],
+                "symptom_description": [
+                    "respons_dari_suatu_organisme_terhadap_patogen_dan_gangguan_mekanis_dalam_jaringan;_berupa_rangkaian_reaksi_yang_terjadi_pada_tempat_jaringan_yang_mengalami_cedera",
+                    "signs_of_activation_of_the_immune_system"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q18554242",
+            "disease_name": [
+                "episcleritis_periodica_fugax"
+            ],
+            "disease_alias": [
+                "episcleritis_periodica_fugax_(disorder)",
+                "diffuse_episcleritis"
+            ],
+            "disease_description": [
+                "human_disease"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q101991",
+                "symptom_name": [
+                    "radang",
+                    "inflammation"
+                ],
+                "symptom_alias": [
+                    "inflamasi",
+                    "peradangan",
+                    "hyperchemokinemia",
+                    "inflammatory_reaction"
+                ],
+                "symptom_description": [
+                    "respons_dari_suatu_organisme_terhadap_patogen_dan_gangguan_mekanis_dalam_jaringan;_berupa_rangkaian_reaksi_yang_terjadi_pada_tempat_jaringan_yang_mengalami_cedera",
+                    "signs_of_activation_of_the_immune_system"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q18554619",
+            "disease_name": [
+                "scleroperikeratitis"
+            ],
+            "disease_alias": [
+                "scleritis_with_corneal_involvement",
+                "scleritis_with_corneal_involvement_(disorder)"
+            ],
+            "disease_description": [
+                "human_disease"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q101991",
+                "symptom_name": [
+                    "radang",
+                    "inflammation"
+                ],
+                "symptom_alias": [
+                    "inflamasi",
+                    "peradangan",
+                    "hyperchemokinemia",
+                    "inflammatory_reaction"
+                ],
+                "symptom_description": [
+                    "respons_dari_suatu_organisme_terhadap_patogen_dan_gangguan_mekanis_dalam_jaringan;_berupa_rangkaian_reaksi_yang_terjadi_pada_tempat_jaringan_yang_mengalami_cedera",
+                    "signs_of_activation_of_the_immune_system"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q18554762",
+            "disease_name": [
+                "sclerosing_keratitis"
+            ],
+            "disease_alias": [
+                "sclerokeratitis",
+                "sclerokeratitis_(disorder)",
+                "sclerosing_keratitis_(disorder)"
+            ],
+            "disease_description": [
+                "human_disease"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q101991",
+                "symptom_name": [
+                    "radang",
+                    "inflammation"
+                ],
+                "symptom_alias": [
+                    "inflamasi",
+                    "peradangan",
+                    "hyperchemokinemia",
+                    "inflammatory_reaction"
+                ],
+                "symptom_description": [
+                    "respons_dari_suatu_organisme_terhadap_patogen_dan_gangguan_mekanis_dalam_jaringan;_berupa_rangkaian_reaksi_yang_terjadi_pada_tempat_jaringan_yang_mengalami_cedera",
+                    "signs_of_activation_of_the_immune_system"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q18557538",
+            "disease_name": [
+                "nodular_episcleritis"
+            ],
+            "disease_alias": [
+                "nodular_episcleritis_(disorder)"
+            ],
+            "disease_description": [
+                "human_disease"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q101991",
+                "symptom_name": [
+                    "radang",
+                    "inflammation"
+                ],
+                "symptom_alias": [
+                    "inflamasi",
+                    "peradangan",
+                    "hyperchemokinemia",
+                    "inflammatory_reaction"
+                ],
+                "symptom_description": [
+                    "respons_dari_suatu_organisme_terhadap_patogen_dan_gangguan_mekanis_dalam_jaringan;_berupa_rangkaian_reaksi_yang_terjadi_pada_tempat_jaringan_yang_mengalami_cedera",
+                    "signs_of_activation_of_the_immune_system"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q21110038",
+            "disease_name": [
+                "corneal_opacity"
+            ],
+            "disease_alias": [
+                "corneal_opacity"
+            ],
+            "disease_description": [
+                "symptom"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q10874",
+                "symptom_name": [
+                    "kebutaan",
+                    "blindness"
+                ],
+                "symptom_alias": [
+                    "blind",
+                    "being_blind",
+                    "sightlessness"
+                ],
+                "symptom_description": [
+                    "complete_or_nearly_complete_lack_of_vision;_visual_acuity_worse_than_3/60"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q111681631",
+            "disease_name": [
+                "lipaemia_retinalis"
+            ],
+            "disease_alias": [],
+            "disease_description": [
+                "retinal_disease_caused_by_high_amounts_of_triglycerides_in_the_blood"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q11567495",
+                "symptom_name": [
+                    "tak_berwarna",
+                    "colorlessness"
+                ],
+                "symptom_alias": [
+                    "discoloration"
+                ],
+                "symptom_description": [
+                    "absence_of_color;_state_of_being_discolored"
+                ]
+            }
+        ]
+    },
+    {
+        "disease_data": {
+            "disease_id": "Q136524882",
+            "disease_name": [
+                "diplocoria"
+            ],
+            "disease_alias": [
+                "double_pupil"
+            ],
+            "disease_description": [
+                "ophthalmic_condition_characterized_by_the_presence_of_two_pupillary_openings_in_a_single_iris"
+            ]
+        },
+        "symptom_data": [
+            {
+                "symptom_id": "Q281289",
+                "symptom_name": [
+                    "fotofobia",
+                    "photophobia"
+                ],
+                "symptom_alias": [],
+                "symptom_description": [
+                    "gangguan_pada_mata",
+                    "medical_condition"
+                ]
+            }
+        ]
+    }
+]

@@ -1,0 +1,434 @@
+[
+    {
+        "disease": {
+            "name": "konjungtivitis",
+            "url": "http://www.wikidata.org/entity/Q167844"
+        },
+        "symptom": [
+            {
+                "name": "radang",
+                "url": "http://www.wikidata.org/entity/Q101991"
+            },
+            {
+                "name": "mata_merah",
+                "url": "http://www.wikidata.org/entity/Q2610154"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "katarak",
+            "url": "http://www.wikidata.org/entity/Q127724"
+        },
+        "symptom": [
+            {
+                "name": "gangguan_penglihatan",
+                "url": "http://www.wikidata.org/entity/Q737460"
+            },
+            {
+                "name": "diplopia",
+                "url": "http://www.wikidata.org/entity/Q775940"
+            },
+            {
+                "name": "glare",
+                "url": "http://www.wikidata.org/entity/Q72759"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "iridocyclitis",
+            "url": "http://www.wikidata.org/entity/Q145790"
+        },
+        "symptom": [
+            {
+                "name": "eye_pain",
+                "url": "http://www.wikidata.org/entity/Q21077147"
+            },
+            {
+                "name": "fotofobia",
+                "url": "http://www.wikidata.org/entity/Q281289"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "uveitis",
+            "url": "http://www.wikidata.org/entity/Q280027"
+        },
+        "symptom": [
+            {
+                "name": "radang",
+                "url": "http://www.wikidata.org/entity/Q101991"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "amaurosis",
+            "url": "http://www.wikidata.org/entity/Q285787"
+        },
+        "symptom": [
+            {
+                "name": "kebutaan",
+                "url": "http://www.wikidata.org/entity/Q10874"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "uveal_melanoma",
+            "url": "http://www.wikidata.org/entity/Q356372"
+        },
+        "symptom": [
+            {
+                "name": "kebutaan",
+                "url": "http://www.wikidata.org/entity/Q10874"
+            },
+            {
+                "name": "gangguan_penglihatan",
+                "url": "http://www.wikidata.org/entity/Q737460"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "achromatopsia",
+            "url": "http://www.wikidata.org/entity/Q432396"
+        },
+        "symptom": [
+            {
+                "name": "nistagmus",
+                "url": "http://www.wikidata.org/entity/Q220989"
+            },
+            {
+                "name": "amblyopio",
+                "url": "http://www.wikidata.org/entity/Q207855"
+            },
+            {
+                "name": "fotofobia",
+                "url": "http://www.wikidata.org/entity/Q281289"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "allergic_conjunctivitis",
+            "url": "http://www.wikidata.org/entity/Q471521"
+        },
+        "symptom": [
+            {
+                "name": "allergic_response",
+                "url": "http://www.wikidata.org/entity/Q4732121"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "keratitis",
+            "url": "http://www.wikidata.org/entity/Q757838"
+        },
+        "symptom": [
+            {
+                "name": "radang",
+                "url": "http://www.wikidata.org/entity/Q101991"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "blefaritis",
+            "url": "http://www.wikidata.org/entity/Q845698"
+        },
+        "symptom": [
+            {
+                "name": "radang",
+                "url": "http://www.wikidata.org/entity/Q101991"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "keratitis_epitel",
+            "url": "http://www.wikidata.org/entity/Q1117652"
+        },
+        "symptom": [
+            {
+                "name": "punctate_epithelial_erosions",
+                "url": "http://www.wikidata.org/entity/Q7260020"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "endoftalmitis",
+            "url": "http://www.wikidata.org/entity/Q1294912"
+        },
+        "symptom": [
+            {
+                "name": "radang",
+                "url": "http://www.wikidata.org/entity/Q101991"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "loiasis",
+            "url": "http://www.wikidata.org/entity/Q1760607"
+        },
+        "symptom": [
+            {
+                "name": "rasa_sakit",
+                "url": "http://www.wikidata.org/entity/Q81938"
+            },
+            {
+                "name": "sembap",
+                "url": "http://www.wikidata.org/entity/Q152234"
+            },
+            {
+                "name": "bisul",
+                "url": "http://www.wikidata.org/entity/Q164655"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "thelaziasis",
+            "url": "http://www.wikidata.org/entity/Q2090711"
+        },
+        "symptom": [
+            {
+                "name": "tear_secretion",
+                "url": "http://www.wikidata.org/entity/Q12153824"
+            },
+            {
+                "name": "sensasi",
+                "url": "http://www.wikidata.org/entity/Q3955369"
+            },
+            {
+                "name": "konjungtivitis",
+                "url": "http://www.wikidata.org/entity/Q167844"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "amaurosis_fugax",
+            "url": "http://www.wikidata.org/entity/Q2146228"
+        },
+        "symptom": [
+            {
+                "name": "temporary_blindness",
+                "url": "http://www.wikidata.org/entity/Q21110145"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "eye_injury",
+            "url": "http://www.wikidata.org/entity/Q2681162"
+        },
+        "symptom": [
+            {
+                "name": "ocular_changes",
+                "url": "http://www.wikidata.org/entity/Q21112553"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "flash_blindness",
+            "url": "http://www.wikidata.org/entity/Q3603152"
+        },
+        "symptom": [
+            {
+                "name": "temporary_blindness",
+                "url": "http://www.wikidata.org/entity/Q21110145"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "moorens_ulcer",
+            "url": "http://www.wikidata.org/entity/Q4003012"
+        },
+        "symptom": [
+            {
+                "name": "radang",
+                "url": "http://www.wikidata.org/entity/Q101991"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "exudative_vitreoretinopathy",
+            "url": "http://www.wikidata.org/entity/Q5432936"
+        },
+        "symptom": [
+            {
+                "name": "hemorrhage",
+                "url": "http://www.wikidata.org/entity/Q102186528"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "interstitial_keratitis",
+            "url": "http://www.wikidata.org/entity/Q6057162"
+        },
+        "symptom": [
+            {
+                "name": "radang",
+                "url": "http://www.wikidata.org/entity/Q101991"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "retinal_vasculitis",
+            "url": "http://www.wikidata.org/entity/Q7316771"
+        },
+        "symptom": [
+            {
+                "name": "radang",
+                "url": "http://www.wikidata.org/entity/Q101991"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "acute_hemorrhagic_conjunctivitis",
+            "url": "http://www.wikidata.org/entity/Q11491562"
+        },
+        "symptom": [
+            {
+                "name": "fotofobia",
+                "url": "http://www.wikidata.org/entity/Q281289"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "baylisascariasis",
+            "url": "http://www.wikidata.org/entity/Q18553239"
+        },
+        "symptom": [
+            {
+                "name": "kebutaan",
+                "url": "http://www.wikidata.org/entity/Q10874"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "infantile_cerebellar-retinal_degeneration",
+            "url": "http://www.wikidata.org/entity/Q18553533"
+        },
+        "symptom": [
+            {
+                "name": "neonatal_hypotonia",
+                "url": "http://www.wikidata.org/entity/Q16566386"
+            },
+            {
+                "name": "retinal_degeneration",
+                "url": "http://www.wikidata.org/entity/Q3043268"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "serous_conjunctivitis_except_viral",
+            "url": "http://www.wikidata.org/entity/Q18554031"
+        },
+        "symptom": [
+            {
+                "name": "radang",
+                "url": "http://www.wikidata.org/entity/Q101991"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "episcleritis_periodica_fugax",
+            "url": "http://www.wikidata.org/entity/Q18554242"
+        },
+        "symptom": [
+            {
+                "name": "radang",
+                "url": "http://www.wikidata.org/entity/Q101991"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "scleroperikeratitis",
+            "url": "http://www.wikidata.org/entity/Q18554619"
+        },
+        "symptom": [
+            {
+                "name": "radang",
+                "url": "http://www.wikidata.org/entity/Q101991"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "sclerosing_keratitis",
+            "url": "http://www.wikidata.org/entity/Q18554762"
+        },
+        "symptom": [
+            {
+                "name": "radang",
+                "url": "http://www.wikidata.org/entity/Q101991"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "nodular_episcleritis",
+            "url": "http://www.wikidata.org/entity/Q18557538"
+        },
+        "symptom": [
+            {
+                "name": "radang",
+                "url": "http://www.wikidata.org/entity/Q101991"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "corneal_opacity",
+            "url": "http://www.wikidata.org/entity/Q21110038"
+        },
+        "symptom": [
+            {
+                "name": "kebutaan",
+                "url": "http://www.wikidata.org/entity/Q10874"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "lipaemia_retinalis",
+            "url": "http://www.wikidata.org/entity/Q111681631"
+        },
+        "symptom": [
+            {
+                "name": "tak_berwarna",
+                "url": "http://www.wikidata.org/entity/Q11567495"
+            }
+        ]
+    },
+    {
+        "disease": {
+            "name": "diplocoria",
+            "url": "http://www.wikidata.org/entity/Q136524882"
+        },
+        "symptom": [
+            {
+                "name": "fotofobia",
+                "url": "http://www.wikidata.org/entity/Q281289"
+            }
+        ]
+    }
+]

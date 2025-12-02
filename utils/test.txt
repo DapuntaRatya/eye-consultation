@@ -1,0 +1,6 @@
+test :
+1. mata seperti tertutupi sesuatu, kadang buram, sulit melihat --> katarak
+2. mata berair dan gatal, seperti kemasukan debu --> konjungtivitis
+3. mata sulit dibuka, ada rasa mengganjal, sedikit bengkak --> keratitis
+4. kelopak mata bengkak, kemerahan, terasa nyeri --> blefaritis
+5. muncul putih putih di bagian mata, penglihatan jadi buram --> pterigium
