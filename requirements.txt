@@ -1,1 +1,1 @@
-pip install sentence-transformers numpy tf-keras
+pip install sentence-transformers numpy tf-keras scikit-learn
