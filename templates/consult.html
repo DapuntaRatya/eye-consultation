@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Sistem Konsultasi Gejala Mata</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<div class="app-shell">
+  <header class="app-header">
+    <div>
+      <h1>Sistem Konsultasi Gejala Mata</h1>
+      <p class="subtitle">Prototype NLP + chatbot</p>
+    </div>
+    <span class="beta-pill">Beta</span>
+  </header>
+
+  <main class="layout">
+    <!-- PANEL KIRI: CHATBOT -->
+    <section class="panel chat-panel">
+      <div class="panel-inner">
+        <div class="chat-window">
+          <div id="chat-log" class="chat-log"></div>
+        </div>
+
+        <div class="chat-input-area">
+          <label for="keluhan-input" class="input-label">
+            Ceritakan keluhan matamu:
+          </label>
+          <textarea
+            id="keluhan-input"
+            class="input-textarea"
+            placeholder="Contoh: mata saya merah, berair, dan gatal..."
+          ></textarea>
+
+          <div class="chat-actions">
+            <div id="answer-controls" class="answer-controls hidden">
+              <span class="answer-label">Jawaban kamu:</span>
+              <button id="btn-no" type="button" class="btn-ghost">Tidak</button>
+              <button id="btn-yes" type="button" class="btn-primary small">Iya</button>
+            </div>
+
+            <div class="primary-actions">
+              <button id="reset-btn" type="button" class="btn-secondary">
+                Reset Sesi
+              </button>
+              <button id="start-btn" type="button" class="btn-primary">
+                Mulai Konsultasi
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PANEL KANAN: PERKIRAAN & RINGKASAN -->
+    <section class="panel side-panel">
+      <div class="panel-inner">
+        <h2 class="panel-title">Perkiraan Sementara</h2>
+        <div id="summary-list" class="summary-list">
+          <p class="summary-placeholder">
+Belum ada data. Mulai konsultasi untuk melihat daftar kemungkinan penyakit.
+          </p>
+        </div>
+      </div>
+
+      <div class="panel-inner" style="margin-top: 16px;">
+        <h2 class="panel-title">Ringkasan Akhir</h2>
+        <pre id="final-text" class="final-text">
+Belum ada ringkasan. Sistem akan menampilkan penjelasan di sini setelah dialog cukup.</pre>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script src="{{ url_for('static', filename='js/consult.js') }}"></script>
+</body>
+</html>

@@ -284,3 +284,12 @@ TOP_K_DIALOG_CANDIDATES = 3       # fokus dulu ke 3 penyakit teratas
 MAX_DIALOG_QUESTIONS    = 10      # maksimum pertanyaan ya/tidak
 MIN_SYMPTOM_UTILITY     = 0.20    # gejala terlalu lemah -> tidak usah ditanya
 EARLY_STOP_GAP          = 0.75    # kalau #1 jauh di atas #2, boleh berhenti
+
+# ====== Parameter kepercayaan untuk ringkasan akhir ======
+
+# Skor minimal supaya sistem berani bilang
+# "kemungkinan terbesar saat ini adalah X"
+MIN_FINAL_CONFIDENCE_SCORE = 0.3  # bisa kamu tuning, 0.2–0.3 cukup aman
+
+# Minimal jumlah gejala yang dijawab "iya" untuk penyakit teratas
+MIN_POSITIVE_SYMPTOMS_FOR_CONFIDENCE = 3
