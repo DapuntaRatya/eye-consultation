@@ -1,3 +1,4 @@
+# build/engine.py
 import os
 os.environ["TRANSFORMERS_NO_TF"] = "1"
 
@@ -15,6 +16,8 @@ from .config import (
     ALPHA_SIMILARITY,
     BETA_LEXICAL,
     STOPWORDS,
+    template_symptom,
+    SYMPTOM_DEF,
 )
 from .preprocessing import normalize_text, tokens_from_text
 
@@ -30,6 +33,7 @@ def keyword_overlap(complaint: str, profile_text: str, max_keywords: int = 5):
     overlap_filtered = [t for t in overlap if t not in STOPWORDS]
 
     return overlap_filtered[:max_keywords]
+
 
 class EyeSemanticEngine:
     def __init__(self, model_path: str = MODEL_PATH):
@@ -52,13 +56,55 @@ class EyeSemanticEngine:
         embedding_model_name = str(data["embedding_model_name"][0])
         self.embedding_model_name = embedding_model_name
         print(f"[ENGINE] Penyakit: {self.N}")
+        print(f"[ENGINE] Embedding model: {self.embedding_model_name}")
 
         self.embedder = SentenceTransformer(self.embedding_model_name)
 
+        # set token disease sebagai set
         self.disease_token_sets: List[set] = [
             set(tokens) for tokens in self.token_lists
         ]
 
+        # ============================================================
+        #  SYMPTOM MATRIX: bobot otomatis untuk tiap (penyakit, gejala)
+        # ============================================================
+        # Urutan kunci gejala yang dipakai engine. Kita pakai template_symptom
+        # tapi hanya yang punya definisi di SYMPTOM_DEF.
+        self.symptom_keys: List[str] = [
+            key for key in template_symptom if key in SYMPTOM_DEF
+        ]
+
+        S = len(self.symptom_keys)
+        self.symptom_matrix = np.zeros((self.N, S), dtype=float)
+
+        for di, tokens in enumerate(self.token_lists):
+            dset = set(tokens)
+
+            for sj, key in enumerate(self.symptom_keys):
+                meta = SYMPTOM_DEF[key]
+                concept_tokens = set(meta.get("tokens", []))
+                if not concept_tokens:
+                    continue
+
+                overlap = dset & concept_tokens
+                if not overlap:
+                    continue
+
+                # bobot = jumlah IDF token konsep yang muncul di penyakit ini
+                score = 0.0
+                for tok in overlap:
+                    score += self.idf_dict.get(tok, 0.0)
+
+                self.symptom_matrix[di, sj] = score
+
+        print(f"[ENGINE] Symptom keys: {len(self.symptom_keys)}")
+        # OPTIONAL: cek berapa banyak gejala yang benar-benar muncul
+        nonzero_cols = (self.symptom_matrix > 0).any(axis=0).sum()
+        print(f"[ENGINE] Symptom columns with any signal: {nonzero_cols}/{S}")
+
+    # --------------------------------------------------------------
+    #  Helper: embedding query
+    # --------------------------------------------------------------
     def encode_query(self, text: str) -> np.ndarray:
         emb = self.embedder.encode([text])
         return emb[0]
@@ -82,37 +128,66 @@ class EyeSemanticEngine:
 
         return raw_scores
 
-    #--> core search
-    def search(self, keluhan: str, top_k: int = TOP_K_DEFAULT) -> List[dict]:
-
-        #--> embedding query (makna)
+    # --------------------------------------------------------------
+    #  Core scoring: komponen sim, lexical, dan skor final
+    # --------------------------------------------------------------
+    def _compute_components(self, keluhan: str):
+        # embedding query (makna)
         query_emb = self.encode_query(keluhan)
-
         sims = cosine_similarity(
             query_emb.reshape(1, -1), self.disease_embeddings
         )[0]
 
-        #--> token query (lexical-IDF)
+        # token query (lexical-IDF)
         query_tokens = tokens_from_text(keluhan)
         lex_raw = self.compute_lexical_raw(query_tokens)
 
-        #--> normalisasi lexical 0..1
+        # normalisasi lexical 0..1
         max_lex = max(lex_raw) if lex_raw else 0.0
         if max_lex <= 0.0:
             lex_norm = [0.0 for _ in lex_raw]
         else:
             lex_norm = [s / max_lex for s in lex_raw]
 
-        results = []
+        scores = []
         for idx in range(self.N):
             sim = float(sims[idx])
             lex = float(lex_norm[idx])
-
-            #--> kombinasi skor: makna + lexical-IDF
             final_score = ALPHA_SIMILARITY * sim + BETA_LEXICAL * lex
+            scores.append(final_score)
 
-            if final_score < MIN_SCORE_THRESHOLD:
+        scores = np.array(scores, dtype=float)
+        sims = np.array(sims, dtype=float)
+        lex_norm = np.array(lex_norm, dtype=float)
+
+        return scores, sims, lex_norm
+
+    # --------------------------------------------------------------
+    #  Skor semua penyakit (dipakai DialogState)
+    # --------------------------------------------------------------
+    def score_all(self, keluhan: str) -> np.ndarray:
+        scores, _, _ = self._compute_components(keluhan)
+        return scores
+
+    # --------------------------------------------------------------
+    #  core search
+    # --------------------------------------------------------------
+    def search(self, keluhan: str, top_k: int = TOP_K_DEFAULT,
+               min_score: float | None = None) -> List[dict]:
+
+        if min_score is None:
+            min_score = MIN_SCORE_THRESHOLD
+
+        scores, sims, lex_norm = self._compute_components(keluhan)
+
+        results = []
+        for idx in range(self.N):
+            final_score = float(scores[idx])
+            if final_score < min_score:
                 continue
+
+            sim = float(sims[idx])
+            lex = float(lex_norm[idx])
 
             #--> overlap untuk reasoning (pakai normalize_text)
             overlap_raw = keyword_overlap(keluhan, self.docs[idx], max_keywords=50)
@@ -139,6 +214,7 @@ class EyeSemanticEngine:
 
         return results[:top_k]
 
+
 def pretty_print_result(results: List[dict]):
 
     if not results:
@@ -160,6 +236,7 @@ def pretty_print_result(results: List[dict]):
     print(f"> Kata/konsep pendukung (overlap): {', '.join(top['overlap_tokens']) or '-'}")
     print(f"> Cuplikan profil penyakit:\n  {snippet}")
 
+
 DiseaseSemanticEngine = EyeSemanticEngine
 
 if __name__ == "__main__":
@@ -168,7 +245,7 @@ if __name__ == "__main__":
     if len(sys.argv) > 1:
         query = " ".join(sys.argv[1:])
         res = engine.search(query)
-        pretty_print_result(query, res)
+        pretty_print_result(res)
     else:
         while True:
             try:
@@ -180,4 +257,4 @@ if __name__ == "__main__":
                 break
 
             res = engine.search(q)
-            pretty_print_result(q, res)
+            pretty_print_result(res)
